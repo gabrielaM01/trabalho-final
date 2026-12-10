@@ -1,0 +1,149 @@
+inst_add 100000 residencial Gabriela Fagundes
+inst_add 100007 essencial Estacao de Tratamento 1
+inst_add 100014 residencial Ana Lima
+inst_add 100021 residencial Hugo Silva
+inst_add 100028 residencial Nelson Lima
+inst_add 100035 residencial Nelson Almeida
+inst_add 100042 residencial Elisa Fagundes
+inst_add 100049 comercial Karen Almeida
+inst_add 100056 residencial Gabriela Ribeiro
+inst_add 100063 residencial Gabriela Lima
+inst_add 100070 industrial Marina Pereira
+inst_add 100077 residencial Hugo Machado
+inst_add 100084 residencial Hugo Oliveira
+inst_add 100091 residencial Diego Lima
+inst_add 100098 residencial Joao Lima
+inst_add 100105 residencial Hugo Silva
+inst_add 100112 residencial Iris Lima
+inst_add 100119 residencial Ana Souza
+inst_add 100126 residencial Hugo Ribeiro
+inst_add 100133 residencial Fabio Ribeiro
+inst_add 100140 comercial Lucas Almeida
+inst_add 100147 comercial Iris Lima
+inst_add 100154 residencial Karen Fagundes
+inst_add 100161 residencial Gabriela Machado
+inst_add 100168 residencial Joao Ribeiro
+inst_add 100175 residencial Marina Lima
+inst_add 100182 essencial Posto de Saude 26
+inst_add 100189 residencial Joao Lima
+inst_add 100196 comercial Karen Silva
+inst_add 100203 residencial Marina Lima
+equipe_add linhaviva Equipe 01
+equipe_add linhaviva Equipe 02
+equipe_add rede Equipe 03
+equipe_add rede Equipe 04
+abrir 100077 fio
+abrir 100182 falta
+abrir 100182 falta
+abrir 100084 falta
+abrir 100084 falta
+abrir 100133 poste
+abrir 100182 poste
+abrir 100098 poste
+abrir 100021 poste
+abrir 100077 falta
+abrir 100028 transformador
+abrir 100147 transformador
+abrir 100147 falta
+abrir 100077 fio
+abrir 100119 poste
+abrir 100119 falta
+abrir 100133 falta
+abrir 100112 fio
+abrir 100112 falta
+abrir 100056 fio
+abrir 100035 fio
+abrir 100119 poste
+abrir 100014 transformador
+abrir 100070 poste
+abrir 100126 transformador
+abrir 100133 falta
+cancelar 100133
+abrir 100049 falta
+abrir 100091 fio
+abrir 100091 falta
+abrir 100119 fio
+abrir 100119 falta
+abrir 100182 poste
+cancelar 100182
+pendentes
+proximo
+inst_cont
+despachar
+despachar
+despachar
+despachar
+equipe_atend
+equipe_disp
+encerrar Equipe 01
+encerrar Equipe 02
+encerrar Equipe 03
+encerrar Equipe 04
+despachar
+despachar
+despachar
+despachar
+encerrar Equipe 01
+encerrar Equipe 02
+encerrar Equipe 03
+encerrar Equipe 04
+despachar
+despachar
+despachar
+despachar
+encerrar Equipe 01
+encerrar Equipe 02
+encerrar Equipe 03
+encerrar Equipe 04
+despachar
+despachar
+despachar
+despachar
+encerrar Equipe 01
+encerrar Equipe 02
+encerrar Equipe 03
+encerrar Equipe 04
+despachar
+despachar
+despachar
+despachar
+encerrar Equipe 01
+encerrar Equipe 02
+encerrar Equipe 03
+encerrar Equipe 04
+despachar
+despachar
+despachar
+despachar
+encerrar Equipe 01
+encerrar Equipe 02
+encerrar Equipe 03
+encerrar Equipe 04
+despachar
+despachar
+despachar
+despachar
+encerrar Equipe 01
+encerrar Equipe 02
+encerrar Equipe 03
+encerrar Equipe 04
+despachar
+despachar
+despachar
+despachar
+encerrar Equipe 01
+encerrar Equipe 02
+encerrar Equipe 03
+encerrar Equipe 04
+inst_cont
+hist
+hist_prox
+hist_prox
+hist_ant
+consulta_cancel
+consulta_equipe Equipe 01
+consulta_inst 100000
+consulta_tipo fio
+equipe_uc 100000
+inst_rem 100203
+sair
